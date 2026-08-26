@@ -57,7 +57,7 @@ function App() {
           className="container mx-auto px-6 md:px-12 xl:px-20 py-6 flex items-center justify-between"
         >
           <div className="flex items-center space-x-3">
-            <img src="/logo.png" alt="AirStream Logo" className="w-10 h-10 object-contain drop-shadow-md" />
+            <img src="./logo.png" alt="AirStream Logo" className="w-10 h-10 object-contain drop-shadow-md" />
             <span className="text-2xl font-bold tracking-tight drop-shadow-sm">AirStream</span>
           </div>
           
@@ -117,7 +117,7 @@ function App() {
             className="lg:w-1/2 relative flex justify-center lg:justify-center lg:pl-12 mt-12 lg:mt-0"
           >
             <img 
-              src="/hero.png" 
+              src="./hero.png" 
               alt="AirStream App Preview" 
               className="w-full max-w-2xl xl:max-w-3xl object-contain drop-shadow-2xl -mt-8 lg:-mt-24 lg:-mr-16"
             />
