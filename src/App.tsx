@@ -1,5 +1,5 @@
 ﻿import { useEffect, useState } from 'react';
-import { Download, Code, Shield, FastForward, Palette, Moon, ArrowDownToLine, Headphones, Users, Star, GitBranch, BadgeCheck, Smartphone, Monitor, FileText, History, Ban, X, Send, Languages, LifeBuoy } from 'lucide-react';
+import { Download, Code, Shield, FastForward, Palette, Moon, ArrowDownToLine, Headphones, Star, BadgeCheck, Smartphone, Monitor, FileText, History, Ban, X, Send, Languages, LifeBuoy } from 'lucide-react';
 import { motion } from 'framer-motion';
 import ReactMarkdown from 'react-markdown';
 
@@ -32,17 +32,17 @@ function App() {
 
   const fadeInUp = {
     hidden: { opacity: 0, y: 40 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } }
+    visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" as const } }
   };
 
   const fadeInLeft = {
     hidden: { opacity: 0, x: -60 },
-    visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: "easeOut" } }
+    visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: "easeOut" as const } }
   };
 
   const fadeInRight = {
     hidden: { opacity: 0, x: 60 },
-    visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: "easeOut" } }
+    visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: "easeOut" as const } }
   };
 
   return (
@@ -228,7 +228,7 @@ function App() {
             initial={{ opacity: 0, y: 60 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
-            transition={{ duration: 0.7, ease: "easeOut" }}
+            transition={{ duration: 0.7, ease: "easeOut" as const }}
             className="bg-brand rounded-[3rem] p-8 md:p-16 flex flex-col lg:flex-row lg:items-center justify-between shadow-2xl"
           >
             
