@@ -159,7 +159,7 @@ function App() {
                 }}
                 className="flex flex-col items-center text-center p-6 rounded-2xl hover:bg-gray-50 transition border border-transparent hover:border-gray-100"
               >
-                <div className="w-16 h-16 bg-rose-100 text-brand rounded-2xl flex items-center justify-center mb-6">
+                <div className="w-16 h-16 bg-orange-100 text-brand rounded-2xl flex items-center justify-center mb-6">
                   <feature.icon className="w-8 h-8" />
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">{feature.title}</h3>
@@ -487,7 +487,7 @@ function App() {
                 <p className="text-gray-300 text-sm mb-6 line-clamp-2">{releaseInfo.body.split('\n')[0].replace('# ', '')}</p>
                 
                 <div className="flex flex-wrap gap-3">
-                  <a href={releaseInfo.downloadUrl} className="bg-rose-300/90 hover:bg-rose-300 text-black px-4 py-2 rounded-full font-bold text-sm flex items-center transition">
+                  <a href={releaseInfo.downloadUrl} className="bg-orange-400/90 hover:bg-orange-400 text-black px-4 py-2 rounded-full font-bold text-sm flex items-center transition">
                     <Download className="w-4 h-4 mr-2" />
                     Download APK
                   </a>
